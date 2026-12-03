@@ -1,0 +1,1370 @@
+[
+ {
+  "id": "era-1868-09-08",
+  "tool": "date",
+  "expected": "慶応4/9/8",
+  "got": "慶応4/9/8",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1868-09-08",
+  "tool": "temporal",
+  "expected": "慶応4/9/8",
+  "got": "ce1868/9/8",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "era-1868-09-08",
+  "tool": "temporal-locale",
+  "expected": "慶応4/9/8",
+  "got": "慶応4/9/8",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1868-10-22",
+  "tool": "date",
+  "expected": "慶応4/10/22",
+  "got": "慶応4/10/22",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1868-10-22",
+  "tool": "temporal",
+  "expected": "慶応4/10/22",
+  "got": "ce1868/10/22",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "era-1868-10-22",
+  "tool": "temporal-locale",
+  "expected": "慶応4/10/22",
+  "got": "慶応4/10/22",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1868-10-23",
+  "tool": "date",
+  "expected": "明治1/10/23",
+  "got": "明治1/10/23",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1868-10-23",
+  "tool": "temporal",
+  "expected": "明治1/10/23",
+  "got": "ce1868/10/23",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "era-1868-10-23",
+  "tool": "temporal-locale",
+  "expected": "明治1/10/23",
+  "got": "明治1/10/23",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1912-07-29",
+  "tool": "date",
+  "expected": "明治45/7/29",
+  "got": "明治45/7/29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1912-07-29",
+  "tool": "temporal",
+  "expected": "明治45/7/29",
+  "got": "明治45/7/29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1912-07-29",
+  "tool": "temporal-locale",
+  "expected": "明治45/7/29",
+  "got": "明治45/7/29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1912-07-30",
+  "tool": "date",
+  "expected": "大正1/7/30",
+  "got": "大正1/7/30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1912-07-30",
+  "tool": "temporal",
+  "expected": "大正1/7/30",
+  "got": "大正1/7/30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1912-07-30",
+  "tool": "temporal-locale",
+  "expected": "大正1/7/30",
+  "got": "大正1/7/30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1926-12-24",
+  "tool": "date",
+  "expected": "大正15/12/24",
+  "got": "大正15/12/24",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1926-12-24",
+  "tool": "temporal",
+  "expected": "大正15/12/24",
+  "got": "大正15/12/24",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1926-12-24",
+  "tool": "temporal-locale",
+  "expected": "大正15/12/24",
+  "got": "大正15/12/24",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1926-12-25",
+  "tool": "date",
+  "expected": "昭和1/12/25",
+  "got": "昭和1/12/25",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1926-12-25",
+  "tool": "temporal",
+  "expected": "昭和1/12/25",
+  "got": "昭和1/12/25",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1926-12-25",
+  "tool": "temporal-locale",
+  "expected": "昭和1/12/25",
+  "got": "昭和1/12/25",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1989-01-07",
+  "tool": "date",
+  "expected": "昭和64/1/7",
+  "got": "昭和64/1/7",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1989-01-07",
+  "tool": "temporal",
+  "expected": "昭和64/1/7",
+  "got": "昭和64/1/7",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1989-01-07",
+  "tool": "temporal-locale",
+  "expected": "昭和64/1/7",
+  "got": "昭和64/1/7",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1989-01-08",
+  "tool": "date",
+  "expected": "平成1/1/8",
+  "got": "平成1/1/8",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1989-01-08",
+  "tool": "temporal",
+  "expected": "平成1/1/8",
+  "got": "平成1/1/8",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-1989-01-08",
+  "tool": "temporal-locale",
+  "expected": "平成1/1/8",
+  "got": "平成1/1/8",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-2019-04-30",
+  "tool": "date",
+  "expected": "平成31/4/30",
+  "got": "平成31/4/30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-2019-04-30",
+  "tool": "temporal",
+  "expected": "平成31/4/30",
+  "got": "平成31/4/30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-2019-04-30",
+  "tool": "temporal-locale",
+  "expected": "平成31/4/30",
+  "got": "平成31/4/30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-2019-05-01",
+  "tool": "date",
+  "expected": "令和1/5/1",
+  "got": "令和1/5/1",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-2019-05-01",
+  "tool": "temporal",
+  "expected": "令和1/5/1",
+  "got": "令和1/5/1",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "era-2019-05-01",
+  "tool": "temporal-locale",
+  "expected": "令和1/5/1",
+  "got": "令和1/5/1",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-gap",
+  "tool": "date",
+  "expected": "2025-03-09T07:30:00Z",
+  "got": "2025-03-09T07:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-gap",
+  "tool": "temporal",
+  "expected": "2025-03-09T07:30:00Z",
+  "got": "2025-03-09T07:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-gap",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "dst-ny-gap",
+  "tool": "dayjs",
+  "expected": "2025-03-09T07:30:00Z",
+  "got": "2025-03-09T07:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-gap",
+  "tool": "dayjs-jul",
+  "expected": "2025-03-09T07:30:00Z",
+  "got": "2025-03-09T07:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-overlap",
+  "tool": "date",
+  "expected": "2025-11-02T05:30:00Z",
+  "got": "2025-11-02T05:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-overlap",
+  "tool": "temporal",
+  "expected": "2025-11-02T05:30:00Z",
+  "got": "2025-11-02T05:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-ny-overlap",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "dst-ny-overlap",
+  "tool": "dayjs",
+  "expected": "2025-11-02T05:30:00Z",
+  "got": "2025-11-02T06:30:00Z",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "dst-ny-overlap",
+  "tool": "dayjs-jul",
+  "expected": "2025-11-02T05:30:00Z",
+  "got": "2025-11-02T05:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-gap",
+  "tool": "date",
+  "expected": "2025-03-30T01:30:00Z",
+  "got": "2025-03-30T01:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-gap",
+  "tool": "temporal",
+  "expected": "2025-03-30T01:30:00Z",
+  "got": "2025-03-30T01:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-gap",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "dst-london-gap",
+  "tool": "dayjs",
+  "expected": "2025-03-30T01:30:00Z",
+  "got": "2025-03-30T01:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-gap",
+  "tool": "dayjs-jul",
+  "expected": "2025-03-30T01:30:00Z",
+  "got": "2025-03-30T01:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-overlap",
+  "tool": "date",
+  "expected": "2025-10-26T00:30:00Z",
+  "got": "2025-10-26T00:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-overlap",
+  "tool": "temporal",
+  "expected": "2025-10-26T00:30:00Z",
+  "got": "2025-10-26T00:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-london-overlap",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "dst-london-overlap",
+  "tool": "dayjs",
+  "expected": "2025-10-26T00:30:00Z",
+  "got": "2025-10-26T01:30:00Z",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "dst-london-overlap",
+  "tool": "dayjs-jul",
+  "expected": "2025-10-26T00:30:00Z",
+  "got": "2025-10-26T00:30:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-gap",
+  "tool": "date",
+  "expected": "2025-10-04T15:45:00Z",
+  "got": "2025-10-04T15:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-gap",
+  "tool": "temporal",
+  "expected": "2025-10-04T15:45:00Z",
+  "got": "2025-10-04T15:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-gap",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-gap",
+  "tool": "dayjs",
+  "expected": "2025-10-04T15:45:00Z",
+  "got": "2025-10-04T15:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-gap",
+  "tool": "dayjs-jul",
+  "expected": "2025-10-04T15:45:00Z",
+  "got": "2025-10-04T15:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-overlap",
+  "tool": "date",
+  "expected": "2025-04-05T14:45:00Z",
+  "got": "2025-04-05T14:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-overlap",
+  "tool": "temporal",
+  "expected": "2025-04-05T14:45:00Z",
+  "got": "2025-04-05T14:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-overlap",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-overlap",
+  "tool": "dayjs",
+  "expected": "2025-04-05T14:45:00Z",
+  "got": "2025-04-05T14:45:00Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-lordhowe-overlap",
+  "tool": "dayjs-jul",
+  "expected": "2025-04-05T14:45:00Z",
+  "got": "2025-04-05T15:15:00Z",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "month-2025-01-31+1",
+  "tool": "date",
+  "expected": "2025-02-28",
+  "got": "2025-03-03",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "month-2025-01-31+1",
+  "tool": "temporal",
+  "expected": "2025-02-28",
+  "got": "2025-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-01-31+1",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "month-2025-01-31+1",
+  "tool": "dayjs",
+  "expected": "2025-02-28",
+  "got": "2025-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2024-01-31+1",
+  "tool": "date",
+  "expected": "2024-02-29",
+  "got": "2024-03-02",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "month-2024-01-31+1",
+  "tool": "temporal",
+  "expected": "2024-02-29",
+  "got": "2024-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2024-01-31+1",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "month-2024-01-31+1",
+  "tool": "dayjs",
+  "expected": "2024-02-29",
+  "got": "2024-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-08-31+1",
+  "tool": "date",
+  "expected": "2025-09-30",
+  "got": "2025-10-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "month-2025-08-31+1",
+  "tool": "temporal",
+  "expected": "2025-09-30",
+  "got": "2025-09-30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-08-31+1",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "month-2025-08-31+1",
+  "tool": "dayjs",
+  "expected": "2025-09-30",
+  "got": "2025-09-30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-03-31-1",
+  "tool": "date",
+  "expected": "2025-02-28",
+  "got": "2025-03-03",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "month-2025-03-31-1",
+  "tool": "temporal",
+  "expected": "2025-02-28",
+  "got": "2025-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-03-31-1",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "month-2025-03-31-1",
+  "tool": "dayjs",
+  "expected": "2025-02-28",
+  "got": "2025-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-10-31-1",
+  "tool": "date",
+  "expected": "2025-09-30",
+  "got": "2025-10-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "month-2025-10-31-1",
+  "tool": "temporal",
+  "expected": "2025-09-30",
+  "got": "2025-09-30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "month-2025-10-31-1",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "month-2025-10-31-1",
+  "tool": "dayjs",
+  "expected": "2025-09-30",
+  "got": "2025-09-30",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "construct-2025-04-31",
+  "tool": "date",
+  "expected": "error",
+  "got": "2025-05-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "construct-2025-04-31",
+  "tool": "temporal",
+  "expected": "error",
+  "got": "2025-04-30",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "construct-2025-04-31",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "construct-2025-04-31",
+  "tool": "dayjs",
+  "expected": "error",
+  "got": "2025-05-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "construct-2025-04-31",
+  "tool": "dayjs-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "InvalidDate",
+  "ok": true
+ },
+ {
+  "id": "leap-2000-02-29",
+  "tool": "date",
+  "expected": "2000-02-29",
+  "got": "2000-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2000-02-29",
+  "tool": "temporal",
+  "expected": "2000-02-29",
+  "got": "2000-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2000-02-29",
+  "tool": "temporal-strict",
+  "expected": "2000-02-29",
+  "got": "2000-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2000-02-29",
+  "tool": "dayjs",
+  "expected": "2000-02-29",
+  "got": "2000-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2000-02-29",
+  "tool": "dayjs-strict",
+  "expected": "2000-02-29",
+  "got": "2000-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2100-02-29",
+  "tool": "date",
+  "expected": "error",
+  "got": "2100-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-2100-02-29",
+  "tool": "temporal",
+  "expected": "error",
+  "got": "2100-02-28",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-2100-02-29",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "leap-2100-02-29",
+  "tool": "dayjs",
+  "expected": "error",
+  "got": "2100-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-2100-02-29",
+  "tool": "dayjs-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "InvalidDate",
+  "ok": true
+ },
+ {
+  "id": "leap-1900-02-29",
+  "tool": "date",
+  "expected": "error",
+  "got": "1900-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-1900-02-29",
+  "tool": "temporal",
+  "expected": "error",
+  "got": "1900-02-28",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-1900-02-29",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "leap-1900-02-29",
+  "tool": "dayjs",
+  "expected": "error",
+  "got": "1900-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-1900-02-29",
+  "tool": "dayjs-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "InvalidDate",
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+1y",
+  "tool": "date",
+  "expected": "2025-02-28",
+  "got": "2025-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-2024-02-29+1y",
+  "tool": "temporal",
+  "expected": "2025-02-28",
+  "got": "2025-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+1y",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+1y",
+  "tool": "dayjs",
+  "expected": "2025-02-28",
+  "got": "2025-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29-1y",
+  "tool": "date",
+  "expected": "2023-02-28",
+  "got": "2023-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-2024-02-29-1y",
+  "tool": "temporal",
+  "expected": "2023-02-28",
+  "got": "2023-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29-1y",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29-1y",
+  "tool": "dayjs",
+  "expected": "2023-02-28",
+  "got": "2023-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+4y",
+  "tool": "date",
+  "expected": "2028-02-29",
+  "got": "2028-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+4y",
+  "tool": "temporal",
+  "expected": "2028-02-29",
+  "got": "2028-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+4y",
+  "tool": "temporal-strict",
+  "expected": "2028-02-29",
+  "got": "2028-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2024-02-29+4y",
+  "tool": "dayjs",
+  "expected": "2028-02-29",
+  "got": "2028-02-29",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2096-02-29+4y",
+  "tool": "date",
+  "expected": "2100-02-28",
+  "got": "2100-03-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "leap-2096-02-29+4y",
+  "tool": "temporal",
+  "expected": "2100-02-28",
+  "got": "2100-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "leap-2096-02-29+4y",
+  "tool": "temporal-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "leap-2096-02-29+4y",
+  "tool": "dayjs",
+  "expected": "2100-02-28",
+  "got": "2100-02-28",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch--1",
+  "tool": "date",
+  "expected": "1969-12-31T23:59:59.999Z",
+  "got": "1969-12-31T23:59:59.999Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch--1",
+  "tool": "temporal",
+  "expected": "1969-12-31T23:59:59.999Z",
+  "got": "1969-12-31T23:59:59.999Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch--1",
+  "tool": "dayjs",
+  "expected": "1969-12-31T23:59:59.999Z",
+  "got": "1969-12-31T23:59:59.999Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch--1500",
+  "tool": "date",
+  "expected": "1969-12-31T23:59:58.500Z",
+  "got": "1969-12-31T23:59:58.500Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch--1500",
+  "tool": "temporal",
+  "expected": "1969-12-31T23:59:58.500Z",
+  "got": "1969-12-31T23:59:58.500Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch--1500",
+  "tool": "dayjs",
+  "expected": "1969-12-31T23:59:58.500Z",
+  "got": "1969-12-31T23:59:58.500Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch-1900",
+  "tool": "date",
+  "expected": "1900-01-01T00:00:00.000Z",
+  "got": "1900-01-01T00:00:00.000Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch-1900",
+  "tool": "temporal",
+  "expected": "1900-01-01T00:00:00.000Z",
+  "got": "1900-01-01T00:00:00.000Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch-1900",
+  "tool": "dayjs",
+  "expected": "1900-01-01T00:00:00.000Z",
+  "got": "1900-01-01T00:00:00.000Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch-0001",
+  "tool": "date",
+  "expected": "0001-01-01T00:00:00.000Z",
+  "got": "0001-01-01T00:00:00.000Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch-0001",
+  "tool": "temporal",
+  "expected": "0001-01-01T00:00:00.000Z",
+  "got": "0001-01-01T00:00:00.000Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "epoch-0001",
+  "tool": "dayjs",
+  "expected": "0001-01-01T00:00:00.000Z",
+  "got": "0001-01-01T00:00:00.000Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "twodigit-69",
+  "tool": "date",
+  "expected": "0069-01-01",
+  "got": "1969-01-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "twodigit-69",
+  "tool": "temporal",
+  "expected": "0069-01-01",
+  "got": "0069-01-01",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "twodigit-69",
+  "tool": "dayjs",
+  "expected": "0069-01-01",
+  "got": "1969-01-01",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "daysto-1900-01-01",
+  "tool": "date",
+  "expected": "25567",
+  "got": "25567",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "daysto-1900-01-01",
+  "tool": "temporal",
+  "expected": "25567",
+  "got": "25567",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "daysto-1900-01-01",
+  "tool": "dayjs",
+  "expected": "25567",
+  "got": "25567",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-tokyo-1800",
+  "tool": "date",
+  "expected": "1799-12-31T14:41:01Z",
+  "got": "1799-12-31T14:41:01Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-tokyo-1800",
+  "tool": "temporal",
+  "expected": "1799-12-31T14:41:01Z",
+  "got": "1799-12-31T14:41:01Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "dst-tokyo-1800",
+  "tool": "dayjs",
+  "expected": "1799-12-31T14:41:01Z",
+  "got": "1799-12-31T14:41:01Z",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "parse-dateonly-ny",
+  "tool": "date",
+  "expected": "2025-01-01",
+  "got": "2024-12-31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "parse-dateonly-ny",
+  "tool": "temporal",
+  "expected": "2025-01-01",
+  "got": "2025-01-01",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "parse-dateonly-ny",
+  "tool": "dayjs",
+  "expected": "2025-01-01",
+  "got": "2025-01-01",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "parse-dateonly-ny",
+  "tool": "dayjs-strict",
+  "expected": "2025-01-01",
+  "got": "2025-01-01",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "parse-feb30",
+  "tool": "date",
+  "expected": "error",
+  "got": "2025-03-02",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "parse-feb30",
+  "tool": "temporal",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "parse-feb30",
+  "tool": "dayjs",
+  "expected": "error",
+  "got": "2025-03-02",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "parse-feb30",
+  "tool": "dayjs-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "InvalidDate",
+  "ok": true
+ },
+ {
+  "id": "parse-abc",
+  "tool": "date",
+  "expected": "error",
+  "got": "Invalid Date",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "parse-abc",
+  "tool": "temporal",
+  "expected": "error",
+  "got": "error",
+  "error": "RangeError",
+  "ok": true
+ },
+ {
+  "id": "parse-abc",
+  "tool": "dayjs",
+  "expected": "error",
+  "got": "Invalid Date",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "parse-abc",
+  "tool": "dayjs-strict",
+  "expected": "error",
+  "got": "error",
+  "error": "InvalidDate",
+  "ok": true
+ },
+ {
+  "id": "mutate-alias",
+  "tool": "date",
+  "expected": "2025-01-01",
+  "got": "2025-01-02",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "mutate-alias",
+  "tool": "temporal",
+  "expected": "2025-01-01",
+  "got": "2025-01-01",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "mutate-alias",
+  "tool": "dayjs",
+  "expected": "2025-01-01",
+  "got": "2025-01-01",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-ja-style",
+  "tool": "date",
+  "expected": "2025年1月31日",
+  "got": "2025年1月31日",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-ja-style",
+  "tool": "temporal",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-ja-style",
+  "tool": "temporal-zoned",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-ja-style",
+  "tool": "temporal-via-date",
+  "expected": "2025年1月31日",
+  "got": "2025年1月31日",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-ja-fields",
+  "tool": "date",
+  "expected": "2025年1月31日",
+  "got": "2025年1月31日",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-ja-fields",
+  "tool": "temporal",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-ja-fields",
+  "tool": "temporal-zoned",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-ja-fields",
+  "tool": "temporal-via-date",
+  "expected": "2025年1月31日",
+  "got": "2025年1月31日",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-zh-style",
+  "tool": "date",
+  "expected": "2025年1月31日",
+  "got": "2025年1月31日",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-zh-style",
+  "tool": "temporal",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-zh-style",
+  "tool": "temporal-zoned",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-zh-style",
+  "tool": "temporal-via-date",
+  "expected": "2025年1月31日",
+  "got": "2025年1月31日",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-en-style",
+  "tool": "date",
+  "expected": "January 31, 2025",
+  "got": "January 31, 2025",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-en-style",
+  "tool": "temporal",
+  "expected": "January 31, 2025",
+  "got": "January 31, 2025",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-en-style",
+  "tool": "temporal-zoned",
+  "expected": "January 31, 2025",
+  "got": "January 31, 2025",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-en-style",
+  "tool": "temporal-via-date",
+  "expected": "January 31, 2025",
+  "got": "January 31, 2025",
+  "error": null,
+  "ok": true
+ }
+]

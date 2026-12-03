@@ -1,0 +1,5 @@
+os: Ubuntu 26.04.1 LTS (aarch64)
+system tzdata: 2026f-0ubuntu0.26.04.1
+node: v26.14.0, Temporal: object, V8 14.6.202.34-node.58, ICU 78.3, CLDR 48.0, tz 2026e
+dayjs: 1.11.23 (published 2026-08-17)
+python: Python 3.14.4

@@ -1,0 +1,1 @@
+node v26.14.0; 7 runs x 100000 iterations; idle share before each run: min 0.988; dayjs files: dayjs.min.js 7161 B(gzip 後 3044 B)、plugin/utc.js 2261 B(gzip 後 969 B)、plugin/timezone.js 2216 B(gzip 後 1122 B)

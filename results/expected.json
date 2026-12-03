@@ -1,0 +1,182 @@
+{
+ "era-1868-09-08": {
+  "expected": "慶応4/9/8",
+  "strict": "慶応4/9/8"
+ },
+ "era-1868-10-22": {
+  "expected": "慶応4/10/22",
+  "strict": "慶応4/10/22"
+ },
+ "era-1868-10-23": {
+  "expected": "明治1/10/23",
+  "strict": "明治1/10/23"
+ },
+ "era-1912-07-29": {
+  "expected": "明治45/7/29",
+  "strict": "明治45/7/29"
+ },
+ "era-1912-07-30": {
+  "expected": "大正1/7/30",
+  "strict": "大正1/7/30"
+ },
+ "era-1926-12-24": {
+  "expected": "大正15/12/24",
+  "strict": "大正15/12/24"
+ },
+ "era-1926-12-25": {
+  "expected": "昭和1/12/25",
+  "strict": "昭和1/12/25"
+ },
+ "era-1989-01-07": {
+  "expected": "昭和64/1/7",
+  "strict": "昭和64/1/7"
+ },
+ "era-1989-01-08": {
+  "expected": "平成1/1/8",
+  "strict": "平成1/1/8"
+ },
+ "era-2019-04-30": {
+  "expected": "平成31/4/30",
+  "strict": "平成31/4/30"
+ },
+ "era-2019-05-01": {
+  "expected": "令和1/5/1",
+  "strict": "令和1/5/1"
+ },
+ "dst-ny-gap": {
+  "expected": "2025-03-09T07:30:00Z",
+  "strict": "error"
+ },
+ "dst-ny-overlap": {
+  "expected": "2025-11-02T05:30:00Z",
+  "strict": "error"
+ },
+ "dst-london-gap": {
+  "expected": "2025-03-30T01:30:00Z",
+  "strict": "error"
+ },
+ "dst-london-overlap": {
+  "expected": "2025-10-26T00:30:00Z",
+  "strict": "error"
+ },
+ "dst-lordhowe-gap": {
+  "expected": "2025-10-04T15:45:00Z",
+  "strict": "error"
+ },
+ "dst-lordhowe-overlap": {
+  "expected": "2025-04-05T14:45:00Z",
+  "strict": "error"
+ },
+ "month-2025-01-31+1": {
+  "expected": "2025-02-28",
+  "strict": "error"
+ },
+ "month-2024-01-31+1": {
+  "expected": "2024-02-29",
+  "strict": "error"
+ },
+ "month-2025-08-31+1": {
+  "expected": "2025-09-30",
+  "strict": "error"
+ },
+ "month-2025-03-31-1": {
+  "expected": "2025-02-28",
+  "strict": "error"
+ },
+ "month-2025-10-31-1": {
+  "expected": "2025-09-30",
+  "strict": "error"
+ },
+ "construct-2025-04-31": {
+  "expected": "error",
+  "strict": "error"
+ },
+ "leap-2000-02-29": {
+  "expected": "2000-02-29",
+  "strict": "2000-02-29"
+ },
+ "leap-2100-02-29": {
+  "expected": "error",
+  "strict": "error"
+ },
+ "leap-1900-02-29": {
+  "expected": "error",
+  "strict": "error"
+ },
+ "leap-2024-02-29+1y": {
+  "expected": "2025-02-28",
+  "strict": "error"
+ },
+ "leap-2024-02-29-1y": {
+  "expected": "2023-02-28",
+  "strict": "error"
+ },
+ "leap-2024-02-29+4y": {
+  "expected": "2028-02-29",
+  "strict": "2028-02-29"
+ },
+ "leap-2096-02-29+4y": {
+  "expected": "2100-02-28",
+  "strict": "error"
+ },
+ "epoch--1": {
+  "expected": "1969-12-31T23:59:59.999Z",
+  "strict": "1969-12-31T23:59:59.999Z"
+ },
+ "epoch--1500": {
+  "expected": "1969-12-31T23:59:58.500Z",
+  "strict": "1969-12-31T23:59:58.500Z"
+ },
+ "epoch-1900": {
+  "expected": "1900-01-01T00:00:00.000Z",
+  "strict": "1900-01-01T00:00:00.000Z"
+ },
+ "epoch-0001": {
+  "expected": "0001-01-01T00:00:00.000Z",
+  "strict": "0001-01-01T00:00:00.000Z"
+ },
+ "twodigit-69": {
+  "expected": "0069-01-01",
+  "strict": "0069-01-01"
+ },
+ "daysto-1900-01-01": {
+  "expected": 25567,
+  "strict": 25567
+ },
+ "dst-tokyo-1800": {
+  "expected": "1799-12-31T14:41:01Z",
+  "strict": "1799-12-31T14:41:01Z"
+ },
+ "parse-dateonly-ny": {
+  "expected": "2025-01-01",
+  "strict": "2025-01-01"
+ },
+ "parse-feb30": {
+  "expected": "error",
+  "strict": "error"
+ },
+ "parse-abc": {
+  "expected": "error",
+  "strict": "error"
+ },
+ "mutate-alias": {
+  "expected": "2025-01-01",
+  "strict": "2025-01-01"
+ },
+ "format-ja-style": {
+  "expected": "2025年1月31日",
+  "strict": "2025年1月31日"
+ },
+ "format-ja-fields": {
+  "expected": "2025年1月31日",
+  "strict": "2025年1月31日"
+ },
+ "format-zh-style": {
+  "expected": "2025年1月31日",
+  "strict": "2025年1月31日"
+ },
+ "format-en-style": {
+  "expected": "January 31, 2025",
+  "strict": "January 31, 2025"
+ }
+}
