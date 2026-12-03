@@ -1265,6 +1265,14 @@
  },
  {
   "id": "format-ja-style",
+  "tool": "temporal-formatter",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-ja-style",
   "tool": "temporal-via-date",
   "expected": "2025年1月31日",
   "got": "2025年1月31日",
@@ -1297,6 +1305,14 @@
  },
  {
   "id": "format-ja-fields",
+  "tool": "temporal-formatter",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-ja-fields",
   "tool": "temporal-via-date",
   "expected": "2025年1月31日",
   "got": "2025年1月31日",
@@ -1322,6 +1338,14 @@
  {
   "id": "format-zh-style",
   "tool": "temporal-zoned",
+  "expected": "2025年1月31日",
+  "got": "2025/1/31",
+  "error": null,
+  "ok": false
+ },
+ {
+  "id": "format-zh-style",
+  "tool": "temporal-formatter",
   "expected": "2025年1月31日",
   "got": "2025/1/31",
   "error": null,
@@ -1354,6 +1378,14 @@
  {
   "id": "format-en-style",
   "tool": "temporal-zoned",
+  "expected": "January 31, 2025",
+  "got": "January 31, 2025",
+  "error": null,
+  "ok": true
+ },
+ {
+  "id": "format-en-style",
+  "tool": "temporal-formatter",
   "expected": "January 31, 2025",
   "got": "January 31, 2025",
   "error": null,

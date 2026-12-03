@@ -158,16 +158,20 @@
 {"tool":"date","id":"format-ja-style","out":"2025年1月31日"}
 {"tool":"temporal","id":"format-ja-style","out":"2025/1/31"}
 {"tool":"temporal-zoned","id":"format-ja-style","out":"2025/1/31"}
+{"tool":"temporal-formatter","id":"format-ja-style","out":"2025/1/31"}
 {"tool":"temporal-via-date","id":"format-ja-style","out":"2025年1月31日"}
 {"tool":"date","id":"format-ja-fields","out":"2025年1月31日"}
 {"tool":"temporal","id":"format-ja-fields","out":"2025/1/31"}
 {"tool":"temporal-zoned","id":"format-ja-fields","out":"2025/1/31"}
+{"tool":"temporal-formatter","id":"format-ja-fields","out":"2025/1/31"}
 {"tool":"temporal-via-date","id":"format-ja-fields","out":"2025年1月31日"}
 {"tool":"date","id":"format-zh-style","out":"2025年1月31日"}
 {"tool":"temporal","id":"format-zh-style","out":"2025/1/31"}
 {"tool":"temporal-zoned","id":"format-zh-style","out":"2025/1/31"}
+{"tool":"temporal-formatter","id":"format-zh-style","out":"2025/1/31"}
 {"tool":"temporal-via-date","id":"format-zh-style","out":"2025年1月31日"}
 {"tool":"date","id":"format-en-style","out":"January 31, 2025"}
 {"tool":"temporal","id":"format-en-style","out":"January 31, 2025"}
 {"tool":"temporal-zoned","id":"format-en-style","out":"January 31, 2025"}
+{"tool":"temporal-formatter","id":"format-en-style","out":"January 31, 2025"}
 {"tool":"temporal-via-date","id":"format-en-style","out":"January 31, 2025"}

@@ -117,6 +117,7 @@ const handlers = {
     run("date", c.id, () => viaDate(c.date));
     run("temporal", c.id, () => Temporal.PlainDate.from(c.date).toLocaleString(c.locale, c.options));
     run("temporal-zoned", c.id, () => Temporal.PlainDate.from(c.date).toZonedDateTime("UTC").toLocaleString(c.locale, c.options));
+    run("temporal-formatter", c.id, () => new Intl.DateTimeFormat(c.locale, c.options).format(Temporal.PlainDate.from(c.date)));
     run("temporal-via-date", c.id, () => viaDate(Temporal.PlainDate.from(c.date).toString()));
   },
   mutate(c) {

@@ -89,7 +89,7 @@
     {
       "id": "format",
       "title": "長い日付形式の整形",
-      "tools": [["date", "Date"], ["temporal", "Temporal `PlainDate`"], ["temporal-zoned", "Temporal `ZonedDateTime`"], ["temporal-via-date", "Temporal を `Date` に変換"]],
+      "tools": [["date", "Date"], ["temporal", "Temporal `PlainDate`"], ["temporal-zoned", "Temporal `ZonedDateTime`"], ["temporal-formatter", "Temporal を `Intl.DateTimeFormat` に渡す"], ["temporal-via-date", "Temporal を `Date` に変換"]],
       "cases": [
         { "id": "format-ja-style", "kind": "format", "date": "2025-01-31", "locale": "ja-JP", "options": { "dateStyle": "long" }, "label": "`ja-JP`、`dateStyle: \"long\"`" },
         { "id": "format-ja-fields", "kind": "format", "date": "2025-01-31", "locale": "ja-JP", "options": { "year": "numeric", "month": "long", "day": "numeric" }, "label": "`ja-JP`、年・月(`long`)・日を指定" },
