@@ -39,7 +39,7 @@ for (const g of groups) {
       const got = value(r);
       const ok = got === want && (got !== "error" || REJECTIONS.has(r.error));
       results.push({ id: c.id, tool, expected: want, got, error: r.error ?? null, ok });
-      cells.push(`${ok ? "✓" : "✗"} \`${show(c, got, r.error)}\``);
+      cells.push(`${ok ? "✅" : "❌"} \`${show(c, got, r.error)}\``);
     }
     lines.push(`| ${[c.label, `\`${show(c, String(e.expected))}\``, ...cells].join(" | ")} |`);
   }
